@@ -5,30 +5,33 @@ main { width: auto; max-width: none; padding: 0; margin: 0; }
 .section { padding: 0 0 7mm; border: 0; }
 .section-top { margin-bottom: 5mm; }
 .section-top { break-after: avoid; }
-.projects { break-before: page; }
+.projects { break-before: auto; margin-top: 10mm; }
 .section-top h2 { font-size: 22pt; margin-top: 2mm; }
 .eyebrow { font-size: 8pt; }
-.about-grid { grid-template-columns: 38mm 1fr; gap: 8mm; }
-.about-person { display: block; }
+.about-grid { display: block; }
+.about-person { display: block; margin-bottom: 5mm; }
+.pdf-profile-heading { display: flex; align-items: baseline; gap: 4mm; margin-bottom: 2mm; }
+.pdf-profile-heading p { margin: 0; font-size: 9pt; color: var(--muted); }
+.pdf-name { margin: 0; font-size: 24pt; line-height: 1.2; }
+.pdf-profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: 2mm 5mm; }
+.pdf-profile-links a { display: inline-flex; align-items: center; gap: 1.5mm; line-height: 16px; }
+.pdf-profile-links img,
+.pdf-email-icon,
+.pdf-email-icon svg { display: block; width: 16px; height: 16px; flex: none; }
 .profile-image { width: 25mm; height: 25mm; }
 .about-person h3 { font-size: 17pt; margin: 3mm 0 1mm; }
-.about-person p { font-size: 9pt; }
+.about-person p { font-size: 9pt; margin: 0 0 2mm; }
 .about-content { grid-template-columns: 30mm 1fr; gap: 3mm 5mm; }
 .about-content h2,.about-content p,.about-content li { font-size: 10pt; margin: 0; }
 .about-content p { grid-column: 2; }
-.about-content h2:last-of-type { grid-row: 4 / span 2; }
-.about-content p:last-child { margin-top: 0; }
-.about-content h2:last-of-type { grid-row: 4; }
-.about-content p:first-of-type { grid-column: 1; grid-row: 5; }
-.about-content p:last-child { grid-column: 2; grid-row: 5; }
 .skill-grid { grid-template-columns: 1fr 1fr; gap: 4mm 7mm; }
 .skill-item { padding: 3mm 0; }
 .skill-item h3 { font-size: 11pt; margin: 0; }
 .skill-icons { gap: 3mm; margin-top: 2mm; }
 .skill-icon,.project-stack .skill-icon { width: 9mm; height: 9mm; }
 .skill-icon img { width: 6mm; height: 6mm; }
-.project-card { grid-template-columns: 62mm 1fr; gap: 6mm; padding: 5mm 0; break-inside: avoid; }
-.project-art { min-height: 42mm; padding: 5mm; }
+.project-card { display: block; padding: 3mm 0; break-inside: avoid; }
+.project-art { display: none; }
 .art-title { font-size: 25pt; }
 .art-caption { font-size: 6pt; letter-spacing: .06em; }
 .art-arrow { font-size: 17pt; bottom: 3mm; right: 4mm; }
@@ -63,8 +66,8 @@ main { width: auto; max-width: none; padding: 0; margin: 0; }
 .project-stack { margin: 3mm 0; }
 .contact { break-inside: avoid; margin-top: 8mm; }
 .projects .text-link { display: none; }
-.pdf-ending { break-before: page; min-height: 268mm; display: flex; flex-direction: column; }
-.pdf-ending .contact { margin-top: auto; padding-top: 12mm; padding-bottom: 0; }
+.pdf-ending { break-before: auto; }
+.pdf-ending .contact { margin-top: 12mm; padding-bottom: 0; }
 .contact-grid { grid-template-columns: 1fr 1fr; gap: 6mm; }
 .contact h2 { font-size: 20pt; }
 .article .contact h2 { border-bottom: 0; }
@@ -77,3 +80,20 @@ a { overflow-wrap: anywhere; }
 .project-art,.project-art:before,.project-art * { transition: none !important; transform: none !important; }
 
 .detail-title{gap:5mm;margin:3mm 0;break-inside:avoid}.detail-title h1{margin:0}.project-logo{width:20mm;height:20mm;border-radius:2mm}
+
+.project-heading { gap: 5mm; margin: 1mm 0 2mm; }
+.project-heading h3 { margin: 0; }
+.projects .project-heading .project-description { font-size: 9pt; margin: 0; }
+.projects .team { font-size: 11pt; line-height: 1.45; margin: 1mm 0; }
+
+.pdf-project .detail-hero { padding-bottom: 1mm; }
+.pdf-project .detail-kicker { gap: 1mm; }
+.pdf-project .detail-team { font-size: 8pt; }
+.pdf-project .detail-title { margin: 2mm 0; }
+.pdf-project .detail-description { margin: 1mm 0; font-size: 11pt; }
+.pdf-project .detail-meta { margin: 1mm 0; }
+
+.pdf-project .detail-heading { margin: 0 0 3mm; gap: 5mm; }
+.pdf-project .detail-heading .detail-title { margin: 0; }
+.pdf-project .detail-heading .detail-kicker > span { color: #6c757d; }
+.pdf-project .detail-kicker .github-link { margin-top: 1.5mm; }
